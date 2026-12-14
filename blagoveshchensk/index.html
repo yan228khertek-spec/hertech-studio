@@ -330,7 +330,7 @@ function heart(id){return btn('fav'+id,'heart',fav.has(id)?'Убрать из и
 
 function contacts(){return `<footer id="contacts"><div class="wrap"><div><h2>Задать вопрос</h2><p>Свяжитесь с консультантом или оставьте почту для ответа.</p><div class="channels">${['WeChat','+86 1XX XXXX XXXX','…@163.com'].map((t,i)=>action('channel'+i,t+icon('up'))).join('')}</div>
 <form id="mail"><label for="email">Ваша электронная почта</label><input id="email" type="email" inputmode="email" autocomplete="off" placeholder="demo@example.com" required><label><input type="checkbox" required> Согласен на обработку персональных данных</label><button class="primary">Запросить консультацию</button><small>Демо. Контакты условные, форма не отправляет данные.</small></form>
-<div class="fine"><span>Экстренная помощь в России · 112</span>${action('help','Другие номера')}<a href="#top" data-a="top">Наверх ↑</a></div><small class="note">${action('credits','Источники фото ↗')}<br>Макет hertech-studio. Фото загружаются с сайтов источников. Резервные иллюстрации созданы с помощью ИИ. Цены, даты и часы работы приведены для примера.</small></div></footer>`}
+<div class="fine"><span>Экстренная помощь в России · 112</span>${action('help','Другие номера')}<a href="#top" data-a="top">Наверх ↑</a></div><small class="note">${action('credits','Источники фото ↗')}</small></div></footer>`}
 function render(){
  const picker=$('#chooser').parentElement;
  document.body.className='d'+design;
