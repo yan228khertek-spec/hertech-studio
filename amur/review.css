@@ -1,0 +1,33 @@
+#ar-launch,#ar-box{font:500 15px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:normal;color:#252722;text-align:left;position:fixed;z-index:100001;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 5px 34px #29201729,0 1px 4px #38251312}
+#ar-launch{display:flex;align-items:center;gap:9px;padding:13px 17px;border-radius:32px;color:white;background:#252722;border:1px solid #ffffff50;cursor:pointer;font-weight:600}
+#ar-launch[aria-pressed=true]{background:#a33224}
+#ar-launch svg{width:17px;height:17px}
+#ar-launch[hidden],#ar-box[hidden],#ar-box [hidden]{display:none!important}
+#ar-box{width:min(386px,calc(100vw - 32px));background:#fffdf8;padding:20px;border:1px solid #dfd8ca;border-radius:19px;max-height:calc(100dvh - 32px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain}
+#ar-box *{box-sizing:border-box;font:inherit;color:inherit;margin:0;line-height:1.42;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere}
+#ar-box .ar-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+#ar-box strong{font-weight:700;font-size:19px}
+#ar-box p,#ar-box small{font-size:13px;color:#615e53;display:block;margin:5px 0 10px}
+#ar-box label{display:block;margin-top:10px;font-size:13px;font-weight:600}
+#ar-box textarea{display:block;width:100%;resize:vertical;font-family:inherit;font-size:16px;font-weight:400;min-height:64px;max-height:32vh;background:white;border:1px solid #cfc5b6;padding:10px;margin:6px 0 10px;border-radius:9px}
+#ar-box button{background:#f1ede4;font-weight:600;display:block;border-radius:10px;padding:11px 12px;cursor:pointer;text-align:center;width:100%;margin-top:8px;border:none;font-size:14px}
+#ar-box button:hover,#ar-launch:hover{filter:brightness(.94)}
+#ar-box .ar-x{padding:3px;margin:0;width:33px;height:33px;border-radius:50%;font-size:19px}
+#ar-box .ar-main{background:#ad3528;color:#fff}
+#ar-box .ar-row{display:flex;gap:8px}
+#ar-box .ar-item{background:transparent;text-align:left;padding:10px 0;border-top:1px solid #ded8cb;border-radius:0;font-weight:400}
+#ar-box .ar-item b{font-size:12px;display:block;color:#a33224;font-weight:650;margin-bottom:4px}
+#ar-box .ar-item s{color:#766f63;display:block;font-size:13px}
+#ar-box .ar-item i{display:block;color:#675946;font-size:13px}
+#ar-box .ar-items{overflow-y:auto;max-height:30dvh;margin-top:10px}
+#ar-box .ar-alert{color:#972c21;font-weight:600}
+.ar-picking [data-ar-key]:hover{outline:2px dashed #bc392d!important;outline-offset:3px;cursor:crosshair!important;background-color:#efb15538}
+.ar-picking img:hover{outline:3px solid #bc392d;outline-offset:-3px;cursor:crosshair}
+.ar-changed{text-decoration:underline dotted #ad3528 2px;text-underline-offset:4px}
+@media(max-width:600px){#ar-launch{font-size:14px;padding:11px 15px}#ar-box{padding:15px}#ar-box .ar-items{max-height:25dvh}}
+@media print{#ar-launch,#ar-box{display:none!important}}
+.ar-changed{overflow-wrap:anywhere}
+body>footer{padding-bottom:85px}
+#ar-box .ar-items span,#ar-box .ar-items s{display:block;white-space:pre-line}
+#ar-box .ar-status:not(:empty){background:#eee8dc;border-radius:9px;padding:9px}
+@media(max-width:750px){.nav,.hero,.map-layout,.map-menu,.map-copy,.bottom .wrap>div{min-width:0}.map-menu button,.place h3,.place .meta,.place .ru,.map-selected{overflow-wrap:anywhere}}
